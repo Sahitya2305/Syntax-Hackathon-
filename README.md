@@ -4,6 +4,8 @@ Team NOCTRA
 # THE MISSING CLUE
 ### Problem Statement 9.7 – Detective Mystery Game
 
+Prototype Link- file:///C:/Users/sahit/OneDrive/Desktop/CASE%20CLOSED/index.html#
+
 ## 1. Project Overview
 The Missing Clue is an interactive detective mystery game in which players investigate a crime by collecting clues, examining evidence, questioning suspects, and identifying the culprit.
 

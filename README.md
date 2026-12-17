@@ -3,7 +3,7 @@ Team NOCTRA
 9.7  The Missing Clue Design a detective game where players investigate a mystery by collecting clues and identifying the culprit.
 # THE MISSING CLUE
 ### Problem Statement 9.7 – Detective Mystery Game
-
+TEAM- NOCTRA
 Prototype Link- file:///C:/Users/sahit/OneDrive/Desktop/CASE%20CLOSED/index.html#
 
 ## 1. Project Overview

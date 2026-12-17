@@ -43,7 +43,9 @@ To be updated during project development.
 Initial project setup and scaffolding.
 
 ## 8. Team Information
-Team details will be added in TEAM_INFO.md.
+Sahitya.K
+Sashrika Reddy Alimity 
+Sansita M
 
 ---
 Developed as part of the hackathon.
